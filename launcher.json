@@ -1,0 +1,19 @@
+{
+  "maintenance": false,
+  "notice": "Yeni surum yayinda. Iyi eglenceler.",
+  "latest_version": "1.0",
+  "maintenance_message": "Su an bakimdayiz. Birazdan geri donucez.",
+  "cards": [
+    { "title": "AIM", "body": "Yumusak hedefleme, takim arkadasi filtresi, downed ve sivil filtresi.", "tag": "V1" },
+    { "title": "RIG", "body": "Iskelet ve kemik cozumu, kafa ve vucut.", "tag": "V1" },
+    { "title": "TRIGGER", "body": "Otomatik atis, gecikme ayari, hedef kilidi.", "tag": "V1" },
+    { "title": "ANTI-CHEAT", "body": "Bypass ve gizleme, surum uyumlu.", "tag": "V1" },
+    { "title": "ESP", "body": "Oyuncu, kargo, rarity ve mesafe gostergesi.", "tag": "VICE" },
+    { "title": "LOOT", "body": "Kargo rarity dogrulamali, canli loot akisi.", "tag": "VICE" },
+    { "title": "GOLD MODE", "body": "Ozel altin modu, gelismis kaynak gosterimi.", "tag": "VICE" },
+    { "title": "RADAR", "body": "Mini harita ve yon gostergesi, canli.", "tag": "VICE" }
+  ],
+  "changelog": [
+    { "version": "1.0", "date": "27.11.2026", "text": "Ilk surum. KeyAuth, iki edisyon, ZZLoader, otomatik guncelleme." }
+  ]
+}
